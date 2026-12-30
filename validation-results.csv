@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (0 1 1 1),out=1,out=1,PASS,"EDA Playground log: T08 0 1 1 1 1"
+T02,Missing input (input_a=x),out=x,out=x,PASS,"EDA Playground log: MISS 0 1 x 1 x"
+T03,Invalid input (enable=2),error: must be 0 or 1,error: must be 0 or 1,PASS,"Input must be 1-bit binary (0 or 1); rejected before simulation"
